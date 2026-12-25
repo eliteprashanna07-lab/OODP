@@ -13,6 +13,8 @@ public class StudentManagement {
 		addStudent("Prabin");
 
 		displayInfo();
+		searchStudent("Gopal");
+		deleteStudent("Anil");
 		
 	}
 	public static void addStudent(String name) {
@@ -23,6 +25,25 @@ public class StudentManagement {
 		System.out.println("Student List:");
 		for(String student:students){
 			System.out.println(students);
+		}
+	
+	}
+	public static void searchStudent (String string) {
+		if(students.contains(string)) {
+			System.out.println(string+" found.");
+		}
+		else {
+			System.out.println(string+" not found");
+		}
+		
+	}
+	public static void deleteStudent(String name) {
+		if(students.remove(name)) {
+			System.out.println(name+ "record delete");
+			
+		}
+		else {
+			System.out.println(name+ "record not found");
 		}
 	}
 }
