@@ -4,8 +4,8 @@ public class StudentManagement {
 	static ArrayList<String> students = new ArrayList<>();
 	public static void main(String[] args) {
 		
-		System.out.println("Student management system");
-		System.out.println("---------------------");
+		System.out.println("Welcome to Student management system");
+		System.out.println("-----------------------------------------------------------");
 		
 		addStudent("Riman");
 		addStudent("Anil");
